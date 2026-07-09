@@ -1,0 +1,237 @@
+.accreditation-page {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  text-align: right;
+  direction: rtl;
+  position: relative;
+  padding-right: 16px;
+}
+
+.page-title::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 4px;
+  background: linear-gradient(180deg, #052c6b, #0f61dd);
+  border-radius: 4px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  direction: rtl;
+}
+
+.accreditation-card {
+  background: #ffffff;
+  border-radius: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  min-height: 360px;
+  box-sizing: border-box;
+  overflow: hidden;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.06),
+    0 1px 2px rgba(0, 0, 0, 0.04);
+  border: 1px solid #e8ecf1;
+}
+
+.accreditation-card:hover {
+  box-shadow: 0 12px 40px rgba(5, 44, 107, 0.12);
+  transform: translateY(-6px);
+  border-color: #c8d0dd;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #052c6b 0%, #0a3d8f 50%, #0f61dd 100%);
+  padding: 28px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-header::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.05) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.card-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  backdrop-filter: blur(4px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+.card-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  text-align: center;
+  direction: rtl;
+}
+
+.card-body {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.card-description {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555555;
+  text-align: right;
+  direction: rtl;
+  margin: 0;
+}
+
+.card-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  direction: rtl;
+}
+
+.feature-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #eef2f7;
+  color: #052c6b;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.feature-badge svg {
+  flex-shrink: 0;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  direction: rtl;
+  width: 100%;
+  padding: 0 24px 24px;
+  box-sizing: border-box;
+}
+
+.btn-outline,
+.btn-primary {
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  outline: none;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+}
+
+.btn-outline {
+  background: #f0f4fa;
+  color: #052c6b;
+  border: 1.5px solid #d0d9e6;
+  flex: 1;
+}
+
+.btn-outline:hover {
+  background: #e3eaf4;
+  border-color: #052c6b;
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #052c6b, #0f61dd);
+  color: #ffffff;
+  flex: 1;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #0a3d8f, #1a72e8);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(15, 97, 221, 0.3);
+}
+
+@media (max-width: 768px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 4px;
+  }
+
+  .page-title {
+    font-size: 26px;
+    margin-bottom: 24px;
+  }
+
+  .card-actions {
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 20px 20px;
+  }
+
+  .btn-outline,
+  .btn-primary {
+    width: 100%;
+  }
+
+  .card-header {
+    padding: 24px 20px 16px;
+  }
+
+  .card-body {
+    padding: 16px 20px;
+  }
+}

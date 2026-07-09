@@ -1,0 +1,156 @@
+.reports-container-rep {
+  direction: rtl;
+  font-family: "Cairo", "Segoe UI", sans-serif;
+}
+
+.reports-header-rep {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.reports-title-rep {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.filter-btn-rep {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter-btn-rep svg {
+  font-size: 26px;
+  color: #64748b;
+  transition: all 0.2s ease;
+}
+
+.filter-btn-rep svg:hover {
+  color: #2563eb;
+  transform: scale(1.1);
+}
+
+/* الجدول */
+.reports-table-rep {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14px;
+  border: 3px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.reports-table-rep th {
+  padding: 14px 16px;
+  text-align: center;
+  font-weight: 700;
+  color: #334155;
+  font-size: 14px;
+  white-space: nowrap;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.reports-table-rep td {
+  padding: 14px 16px;
+  text-align: center;
+  color: #1e293b;
+  vertical-align: middle;
+}
+
+.reports-table-rep td:last-child {
+  border-left: none;
+}
+
+.date-cell-rep {
+  white-space: pre-line;
+  color: #64748b !important;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ✅ تثبيت عرض عمود الحالة */
+.reports-table-rep th:nth-child(4),
+.reports-table-rep td:nth-child(4) {
+  width: 170px;
+}
+
+/* ✅ غلاف الحالة */
+.status-column-rep {
+  position: relative;
+}
+
+/* wrapper */
+.status-cell-rep {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* المسافة بين الدوت والنص */
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.status-dot1-rep {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* الأكشنز */
+.actions-cell-rep {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.download-btn-rep {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #052c6b;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 7px 13px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.download-btn-rep:hover {
+  background: #0f61dd;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(15, 97, 221, 0.3);
+}
+
+.notes-btn-rep {
+  background: #fff;
+  color: #374151;
+  border: 1.5px solid #d1d5db;
+  border-radius: 10px;
+  padding: 7px 13px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.notes-btn-rep:hover {
+  background: #d4e5ff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(15, 97, 221, 0.3);
+}

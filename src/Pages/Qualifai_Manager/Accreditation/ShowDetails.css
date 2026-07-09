@@ -1,0 +1,605 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap");
+
+/* ===== Page Header ===== */
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.main-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.sub-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #6b7280;
+  margin: 0;
+}
+
+.separator {
+  font-size: 24px;
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+/* ===== Table ===== */
+.files-table {
+  width: 100%;
+}
+
+.table-head {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.2fr;
+  gap: 32px;
+  padding: 16px 20px;
+  background: #f8fafc;
+  border-radius: 10px;
+  margin-bottom: 4px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.th-name {
+  text-align: right;
+}
+.th-files {
+  text-align: center;
+}
+.th-actions {
+  text-align: left;
+}
+
+/* ===== Table Rows ===== */
+.table-body {
+  width: 100%;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.2fr;
+  gap: 32px;
+  padding: 20px 20px;
+  border-bottom: 1px solid #f1f3f5;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.table-row:hover {
+  background: #fafbfc;
+  border-radius: 8px;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+/* ===== Name Column ===== */
+.td-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: right;
+}
+
+.doc-icon {
+  color: #0d2b5b;
+  flex-shrink: 0;
+  opacity: 0.7;
+}
+
+.file-name {
+  font-weight: 600;
+  font-size: 19px;
+  color: #1f2937;
+}
+
+/* ===== Files / Years Column ===== */
+.td-files {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.years-group {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.file-badge {
+  position: relative;
+  user-select: none;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* File icon from lucide - only the icon has blue color */
+.file-icon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.file-icon-svg {
+  color: #0d2b5b;
+  transition: all 0.25s ease;
+  filter: drop-shadow(0 3px 6px rgba(13, 43, 91, 0.2));
+  display: block;
+}
+
+.badge-year {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.3px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.file-icon-wrap:hover {
+  transform: translateY(-2px);
+}
+
+.file-icon-wrap:hover .file-icon-svg {
+  filter: drop-shadow(0 4px 10px rgba(13, 43, 91, 0.4));
+}
+
+/* X button */
+.file-badge-x {
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ef4444;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(239, 68, 68, 0.4);
+  padding: 0;
+  line-height: 1;
+}
+
+.file-badge-x:hover {
+  background: #dc2626;
+  transform: scale(1.2);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.55);
+}
+
+/* ===== Actions Column ===== */
+.td-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-family: "Cairo", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  outline: none;
+  border: none;
+  white-space: nowrap;
+  height: 46px;
+  letter-spacing: 0.2px;
+}
+
+.upload-btn {
+  background: #0d2b5b;
+  color: #ffffff;
+  border: 1.5px solid #0d2b5b;
+}
+
+.upload-btn:hover {
+  background: #1a3f7a;
+  border-color: #1a3f7a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(13, 43, 91, 0.25);
+}
+
+.deadline-btn {
+  background: #ffffff;
+  color: #0d2b5b;
+  border: 1.5px solid #d1d5db;
+}
+
+.deadline-btn:hover {
+  border-color: #0d2b5b;
+  background: #f8fafc;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.deadline-btn.has-deadline {
+  background: #f0fdf4;
+  border-color: #22c55e;
+  color: #15803d;
+}
+
+.deadline-btn.has-deadline:hover {
+  background: #dcfce7;
+  box-shadow: 0 4px 14px rgba(34, 197, 94, 0.2);
+}
+
+/* ===== Uploaded State ===== */
+.upload-btn.uploaded {
+  background: #f1f5f9;
+  color: #94a3b8;
+  border-color: #e2e8f0;
+  cursor: not-allowed;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.upload-btn.uploaded::before {
+  display: none;
+}
+
+/* ===== Calendar Modal ===== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  backdrop-filter: blur(4px);
+}
+
+.calendar-modal {
+  background: #ffffff;
+  border-radius: 16px;
+  width: 400px;
+  position: relative;
+  direction: ltr;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.2);
+  animation: modalFadeIn 0.25s ease;
+  overflow: hidden;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px 0;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.close-x-btn {
+  border: none;
+  background: #f0f2f5;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: #666;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.close-x-btn:hover {
+  background: #e4e6e9;
+  color: #1a1a1a;
+}
+
+.modal-body {
+  padding: 20px 24px;
+}
+
+.modal-body .react-calendar {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: #f7f8fa;
+  padding: 12px;
+  font-family: inherit;
+}
+
+.modal-body .react-calendar__navigation {
+  margin-bottom: 8px;
+}
+
+.modal-body .react-calendar__navigation button {
+  font-weight: 600;
+  font-size: 14px;
+  color: #1a1a1a;
+  border-radius: 6px;
+}
+
+.modal-body .react-calendar__navigation button:hover {
+  background: #e8ecf1;
+}
+
+.modal-body .react-calendar__month-view__weekdays {
+  font-size: 12px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+}
+
+.modal-body .react-calendar__month-view__weekdays abbr {
+  text-decoration: none;
+}
+
+.modal-body .react-calendar__tile {
+  border-radius: 8px;
+  font-size: 13px;
+  padding: 8px 4px;
+  color: #333;
+}
+
+.modal-body .react-calendar__tile:enabled:hover {
+  background: #e8ecf1;
+}
+
+.modal-body .react-calendar__tile--active {
+  background: #0d2b5b !important;
+  color: white !important;
+  font-weight: 600;
+}
+
+.modal-body .react-calendar__tile--now {
+  background: #eef2f7;
+  color: #0d2b5b;
+  font-weight: 700;
+}
+
+.calendar-footer-custom {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-row label {
+  font-size: 12px;
+  color: #888;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.input-row input {
+  padding: 10px 12px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #f7f8fa;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+  font-weight: 600;
+}
+
+.input-row input:focus {
+  border-color: #0d2b5b;
+  background: #ffffff;
+}
+
+.reminders-box {
+  border-top: 1px solid #e8e8e8;
+  padding-top: 14px;
+}
+
+.reminder-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reminder-toggle span {
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.ios-switch {
+  position: relative;
+  display: inline-block;
+  width: 42px;
+  height: 24px;
+}
+
+.ios-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider-round {
+  position: absolute;
+  cursor: pointer;
+  background-color: #ccc;
+  border-radius: 34px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: 0.3s;
+}
+
+.slider-round:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.ios-switch input:checked + .slider-round {
+  background-color: #0d2b5b;
+}
+
+.ios-switch input:checked + .slider-round:before {
+  transform: translateX(18px);
+}
+
+.options-list {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.options-list label {
+  font-size: 13px;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 4px 0;
+}
+
+.options-list label:hover {
+  color: #0d2b5b;
+}
+
+.options-list label input[type="checkbox"] {
+  accent-color: #0d2b5b;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.modal-footer {
+  display: flex;
+  gap: 10px;
+  padding: 0 24px 20px;
+}
+
+.modal-cancel-btn {
+  flex: 1;
+  padding: 12px;
+  background: #f0f2f5;
+  color: #555;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.modal-cancel-btn:hover {
+  background: #e4e6e9;
+  color: #1a1a1a;
+}
+
+.ask-edit-btn {
+  flex: 1;
+  padding: 12px;
+  background: #0d2b5b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.ask-edit-btn:hover {
+  background: #0f61dd;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(13, 43, 91, 0.3);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .table-head {
+    display: none;
+  }
+
+  .table-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .td-name {
+    justify-content: center;
+  }
+  .td-files {
+    justify-content: center;
+  }
+  .td-actions {
+    justify-content: center;
+  }
+
+  .action-btn {
+    flex: 1;
+    justify-content: center;
+  }
+}
